@@ -1,0 +1,22 @@
+{
+  "name": "Brazil · NOAA CPC precipitation maps",
+  "hosts": [
+    "www.cpc.ncep.noaa.gov"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "us_cpc_precipitation_maps",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [],
+        "assets": [
+          "maps/CPC/Brazil/**/*"
+        ]
+      },
+      "required": []
+    }
+  ]
+}
